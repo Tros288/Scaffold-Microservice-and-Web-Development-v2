@@ -1,6 +1,8 @@
 # (Week 7 Authentication Demo Contract)
 
-> **สถานะเอกสาร:** PROPOSED — สำหรับใช้งานเป็น local teaching fixture เท่านั้น
+> Status: PROPOSED — local teaching fixture only
+
+
 
 ---
 

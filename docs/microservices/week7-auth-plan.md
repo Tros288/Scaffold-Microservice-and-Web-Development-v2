@@ -1,6 +1,6 @@
-#(Week 7 Authentication Plan)
+# (Week 7 Authentication Plan)
+>Status: PROPOSED — local teaching fixture only
 
-> **สถานะ:** PROPOSED — ใช้สำหรับ local teaching fixture เท่านั้น
 
 ## ภาพรวมผลลัพธ์ที่คาดหวังจากการเรียกใช้งาน
 
