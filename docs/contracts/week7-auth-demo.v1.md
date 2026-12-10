@@ -1,4 +1,4 @@
-# ข้อกำหนดการทำงานระบบยืนยันตัวตน (Week 7 Authentication Demo Contract)
+# (Week 7 Authentication Demo Contract)
 
 > **สถานะเอกสาร:** PROPOSED — สำหรับใช้งานเป็น local teaching fixture เท่านั้น
 

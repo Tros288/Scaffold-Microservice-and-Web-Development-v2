@@ -1,4 +1,4 @@
-# รายงานผลการทดสอบ Act 3: Authentication & Authorization
+# Act 3: Authentication & Authorization
 
 **ชื่อเล่น:** ทอส  
 **เลขที่:** 10

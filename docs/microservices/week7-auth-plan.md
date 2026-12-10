@@ -1,4 +1,4 @@
-# แผนทดสอบการยืนยันตัวตน (Week 7 Authentication Plan)
+#(Week 7 Authentication Plan)
 
 > **สถานะ:** PROPOSED — ใช้สำหรับ local teaching fixture เท่านั้น
 
